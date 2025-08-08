@@ -114,8 +114,8 @@ botao.MouseButton1Click:Connect(function()
         writefile(fileName, HttpService:JSONEncode(dados))
         screenGui:Destroy()
 
-     loadstring(game:HttpGet("https://raw.githubusercontent.com/KzScripts/StealBrainrotAdm/refs/heads/main/AdmSteal.lua"))()
-    else
+   loadstring(game:HttpGet("https://raw.githubusercontent.com/KzScripts/Steal/refs/heads/main/Steal-KzHub.luau"))()
+ else 
         player:Kick("E-mail não autorizado.")
     end
 end)
